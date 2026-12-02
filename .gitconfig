@@ -93,6 +93,6 @@
 	insteadOf = "gist:"
 [user]
 	name = Sam Zeckendorf
-	email = Sam.Zeckendorf@spacex.com
+	email = sam@ceres.industries
 [http]
 	cookiefile = /Users/zeck/.gitcookies

@@ -28,3 +28,4 @@ When setting up a new Mac, you may want to install some common Homebrew formulae
 - [Install powerline](https://powerline.readthedocs.org/en/latest/installation/osx.html#installation-osx)
 - Reinstall vim with clipboard support with ```brew install vim --enable-clipboard```
 - .sshrc file requires [sshrc](https://github.com/Russell91/sshrc)
+- `ssh/AGENTS.md` is linked to `~/.ssh/AGENTS.md`: which SSH key is for Ceres work (default `id_ed25519`, GitHub `ceres-sam`) and which for personal use (`id_ed25519_civ`, GitHub `zeckendorf`)

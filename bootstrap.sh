@@ -41,6 +41,9 @@ function doIt() {
 	fi
     done
     rsync -av ".vim/" ~/.vim/ --quiet
+    # notes for coding agents on which SSH key is for what (Ceres vs personal)
+    mkdir -p ~/.ssh && chmod 0700 ~/.ssh
+    ln -sfn "$(pwd)/ssh/AGENTS.md" ~/.ssh/AGENTS.md
 }
 
 function cp_ssh_cfg() {
